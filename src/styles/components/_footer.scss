@@ -1,0 +1,9 @@
+footer {
+    @include center;
+    height: 50px;
+    width: 100%;
+    color: $white;
+    background: $color-3;
+    font-size: 12px;
+    margin-top: 50px;
+}

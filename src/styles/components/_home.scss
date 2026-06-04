@@ -1,0 +1,38 @@
+.main-content {
+    @include center;
+    margin: 30px auto 0;
+
+    h1 {
+        font-family: $font-title;
+        font-weight: bold;
+        letter-spacing: 1px;
+        font-size: 2.6rem;
+        color: $color-2;
+        margin-bottom: 20px;
+    }
+    #search {
+        height: 30px;
+        width: 300px;
+        text-align: center;
+        border: 1px solid $color-1;
+        border-radius: 10px;
+        font-family: $font-main;
+        padding: 20px 15px;
+        color: $color-1;
+        margin-bottom: 40px;
+
+        &:active {
+            border: 2px solid $color-3;
+        }
+    }
+    .cards-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        margin: 0 20px;
+        gap: 10px;
+
+        @media screen and (max-width: $mobile-media-querie) {
+            margin: 0 5px;
+        }
+    }
+}

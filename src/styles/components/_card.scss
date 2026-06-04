@@ -1,0 +1,50 @@
+.card {
+    @include vertical-center;
+    gap: 10px;
+    padding: 20px 10px;
+    border: 1px solid $color-2;
+    border-radius: 10px;
+
+    @media screen and (max-width: $mobile-media-querie) {
+        padding: 10px 5px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+        color: $color-3;
+
+        @media screen and (max-width: $mobile-media-querie) {
+            font-size: 1.2rem;
+        }
+    }
+    p {
+        text-align: center;
+
+        @media screen and (max-width: $mobile-media-querie) {
+            font-size: 0.6rem;
+        }
+    }
+    img {
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+        width: 100%;
+
+        @media screen and (max-width: $tablet-media-querie) {
+            height: 200px;
+        }
+        @media screen and (max-width: $mobile-media-querie) {
+            height: 150px;
+        }
+    }
+    .description {
+        display: -webkit-box;
+        -webkit-line-clamp: 10;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+
+        @media screen and (max-width: $tablet-media-querie) {
+            -webkit-line-clamp: 5;
+        }
+    }
+}
